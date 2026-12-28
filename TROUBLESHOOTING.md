@@ -18,7 +18,8 @@ Start with **Settings › the label at the top right**. It lists what's missing,
 | **Trips are missing** | Check that **Record drives** is on, and allow **Runs in background** |
 | **A trip has the wrong time** | The head unit's clock can be wrong after a full power cut until it corrects itself |
 | **No km per litre yet** | It needs two full tanks |
-| **0–100 timer starts while parked** | Known issue: GPS drift. It cancels by itself |
+| **0–100 timer starts while parked** | Fixed in 0.9.1. Install the latest version over yours |
+| **Timer appears a moment after I launch** | Normal. It waits until you pass 12 km/h, then counts from when you first rolled |
 | **"GPS reading missed. Run cancelled"** | GPS dropped out. Try somewhere with open sky |
 | **Night look at the wrong time** | Settings › Theme, and choose Day or Night |
 

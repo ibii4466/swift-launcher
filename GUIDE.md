@@ -1,6 +1,6 @@
 # Swift Launcher: full guide
 
-For version 0.9.0 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
+For version 0.9.1 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
 
 **Contents**
 1. [Install](#1-install)
@@ -147,7 +147,7 @@ Open it from **Drive mode › Test runs**, or the button on the Sport home scree
 
 **How accurate is it?** Many head units update GPS about once a second. The app works out the time between readings, so expect about **±0.2 to 0.5 seconds**. A Dragy box reads GPS far more often and is more precise. For a fair comparison, do several runs on the same flat road.
 
-**Known issue in 0.9.0:** while parked, GPS drift can sometimes start the 0–100 timer by itself. It cancels when the speed drops back. Ignore it and wait for **READY** again.
+**While parked,** small GPS drift no longer starts the timer. A launch counts once the car passes 12 km/h, and it's timed from the moment the car first rolled, so the big timer can appear a moment after you set off.
 
 ## 8. Trips and route replay
 

@@ -4,7 +4,7 @@
 
 Built by [Driven by Ibrahim](https://instagram.com/driven.ibrahim) with the help of Claude, for my own Suzuki Swift.
 
-## [⬇ Download SwiftLauncher.apk (beta 0.9.0)](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
+## [⬇ Download SwiftLauncher.apk (beta 0.9.1)](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
 > **This is a beta. Use it at your own risk.**
 > So far it has only been tested in one car: a Suzuki Swift GLX with an HCT / Microntek head unit (Android 13, 1024×600). It is built to support other Android head units too, but nobody has confirmed those yet. You can switch back to your old home screen at any time.

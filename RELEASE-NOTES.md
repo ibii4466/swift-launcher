@@ -2,6 +2,15 @@
 
 Newest first. Everything before 0.9.0 was tested only in my own car and never released.
 
+## 0.9.1 beta (28 December 2026): 0–100 timer fix
+
+**Fixed**
+- The 0–100 and 400 m timers no longer start by themselves while parked. GPS drift used to set them off. A run now counts once the car passes 12 km/h, and it's timed from when the car first rolled, so your old and new times can be compared.
+- 400 m runs now count the first few metres before the timer appears.
+- The SPEED label on the Test runs screen sits in the middle of its card.
+
+**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+
 ## 0.9.0 beta (27 December 2026): fuel mileage, first public beta
 
 **New**
@@ -14,7 +23,7 @@ Newest first. Everything before 0.9.0 was tested only in my own car and never re
 - On some head units, turning the key off and on with the headlights on now keeps the night look.
 
 **Known issues**
-- While parked, GPS drift can sometimes start the 0–100 timer by itself. It cancels when the speed drops back.
+- While parked, GPS drift can sometimes start the 0–100 timer by itself. Fixed in 0.9.1.
 - Trips saved before 0.8.1 with a wrong head unit clock keep the wrong time.
 - The welcome voice fix in 0.8.1 has not yet been confirmed on a real cold start.
 - Fuel mileage has been checked with sample numbers, not yet over real full tanks.
