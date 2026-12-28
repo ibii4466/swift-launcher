@@ -1,0 +1,30 @@
+name: Report a bug
+description: Something doesn't work on your head unit
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Reports are public. Please don't include your address, number plate or a map of your route."
+  - type: input
+    id: car
+    attributes: {label: Your car, placeholder: "Suzuki Swift GLX 2023"}
+    validations: {required: true}
+  - type: input
+    id: panel
+    attributes: {label: Head unit, description: "Brand, model, Android version and screen size", placeholder: "HCT / Microntek, Android 13, 1024x600"}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: App version, description: "At the bottom of Settings", placeholder: "0.9.0"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What happened, and what did you expect?"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: "How can I make it happen again?"}
+  - type: textarea
+    id: media
+    attributes: {label: Photo or video, description: Drag it in here}

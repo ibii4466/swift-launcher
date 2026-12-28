@@ -1,0 +1,16 @@
+name: It works on my head unit
+description: Tell others which cars and head units it works on
+title: "[Works] "
+body:
+  - type: input
+    id: car
+    attributes: {label: Your car}
+    validations: {required: true}
+  - type: input
+    id: panel
+    attributes: {label: Head unit, description: "Brand, model, Android version and screen size"}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: "What works, and what doesn't?"}
+    validations: {required: true}

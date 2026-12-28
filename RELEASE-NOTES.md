@@ -1,0 +1,77 @@
+# Release notes
+
+Newest first. Everything before 0.9.0 was tested only in my own car and never released.
+
+## 0.9.0 beta (27 December 2026): fuel mileage, first public beta
+
+**New**
+- **Fuel mileage:** a **Fuel** tab in Trips with km per litre for each full tank, the month's average, cost, litres and cost per km.
+- **Add fuel:** a big keypad for litres and price (per litre or total), for a full tank or a top-up. Tap a fill-up to change or delete it. It can go on any home button.
+
+**Fixed**
+- The prayer card fits the time and countdown on one line.
+- If the app restarts while you're parked, the 5-minute trip countdown no longer starts again.
+- On some head units, turning the key off and on with the headlights on now keeps the night look.
+
+**Known issues**
+- While parked, GPS drift can sometimes start the 0–100 timer by itself. It cancels when the speed drops back.
+- Trips saved before 0.8.1 with a wrong head unit clock keep the wrong time.
+- The welcome voice fix in 0.8.1 has not yet been confirmed on a real cold start.
+- Fuel mileage has been checked with sample numbers, not yet over real full tanks.
+- Tested in one car only: Suzuki Swift GLX, HCT / Microntek head unit, Android 13.
+
+## 0.8.1 (27 December 2026): trips end by themselves
+- **Trips end when you park:** after 5 minutes standing still, even with the ignition on. The end time is when the car stopped. Moving again within 10 minutes carries on the same trip. Works without GPS too.
+- **Welcome voice:** no longer goes silent for hours after a full power cut set the head unit's clock wrong.
+- **Trip start times:** a trip begun while the clock was wrong now gets the right start time.
+- **PIN removed:** trip reports open directly.
+
+## 0.8.0 (26 December 2026): Glass
+- **Glass home screen:** frosted cards over a living sky, a big clock, Drive and Navigate buttons, and an app dock.
+- **Living sky:** follows the real sunrise and sunset, with an orange glow at each and stars and a moon at night. No internet needed.
+- **Your photo:** use your own picture as the background. It's dimmed at night.
+- **Tall screens:** clock on top, cards in the middle, dock at the bottom.
+- Glass replaces the older Pure screen.
+
+## 0.7.2 (26 December 2026)
+- Fixed the night look after a quick key-off at night.
+- Fixed text fitting so labels can't redraw over and over.
+
+## 0.7.1 (December 2026): preparing for other head units
+- **Night look:** a brightness you set by hand no longer counts as headlights on.
+- **Location:** weather and prayer times wait for GPS instead of guessing a city.
+- **Play and pause:** the button shows whether music is playing in any app.
+- **No web component:** the map becomes "Tap to open Maps" instead of the screen closing.
+- **Test runs:** a damaged saved run is skipped instead of closing the screen.
+
+## 0.7.0 (December 2026): new trip reports
+- **Week, Month and Year** with ‹ › to go back in time.
+- **Week:** km each day, average line, longest drive and busiest day.
+- **Month:** a calendar shaded by km, with "on pace for".
+- **Year:** km each month, busiest and quietest month.
+- The driving score is hidden unless you turn it on.
+
+## 0.6.0 (December 2026): colours
+- **Classic, Red sport, Sand and Teal** for Glance and Sport, each with a day and night look.
+
+## 0.5.x (December 2026)
+- **Drive screen:** one big speedometer and four numbers.
+- **Test runs:** 0–100, 60–100, 100–0 and 400 m with three simple steps, best times and last runs.
+- **Route replay:** a street map with the route coloured by speed, a bar to scrub, and replay speed.
+- **Settings:** big tiles with one simple page each, and a checklist with fix buttons.
+- **Trip time** starts when the car first moves, not when the key turns.
+- **Welcome voice:** works after a short key-off, and with Bluetooth music open.
+- **Text fits** on every screen size, including 4:3 screens.
+- **Equaliser removed:** the head unit doesn't let apps change its sound, so it did nothing you could hear.
+
+## 0.4.0 (December 2026)
+- **Glance and Sport** home screens.
+- **Trips** recorded in the background, with a driving score.
+- **All apps** list with letters to jump, and hold for options.
+- **Smooth speed** with Match my speedometer.
+- **"--" in tunnels** instead of a frozen speed.
+- Built to support more kinds of head unit and screen shapes.
+- Now needs Android 8.0.
+
+## 0.1 to 0.3 (22 December 2026)
+- The first home screen: speed, map, music, service card and app buttons, then the welcome voice, prayer times and the first 0–100 timer.

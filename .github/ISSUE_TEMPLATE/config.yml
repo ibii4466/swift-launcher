@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/ibii4466/swift-launcher/blob/main/TROUBLESHOOTING.md
+    about: Check the common fixes here first.
