@@ -106,7 +106,7 @@ The words at the top left are yours to change, or leave empty to hide: **Setting
 <img src="images/all-apps-groups.png" alt="All apps in groups" width="70%">
 
 A dimmed app, often the camera, can only be opened from the head unit's own home screen. The maker decided that, and Swift Launcher can't change it. The count of which apps you open stays on the head unit.
-- **Jump:** tap a letter on the right.
+
 - **Press and hold an app** to put it on a home button (1 to 6), hide it from the list, or open Android's app info.
 - **Hidden apps:** tap **Show hidden** to see them again. That button only appears once something is hidden.
 
