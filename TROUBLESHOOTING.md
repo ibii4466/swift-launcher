@@ -1,43 +1,164 @@
-# Troubleshooting
+# Fix a problem
 
-Start with **Settings › the label at the top right**. It lists what's missing, with a button to fix it.
+**Start here:** open **Settings** and tap the label at the top right. It lists what's missing, with a button to fix it.
 
-| Problem | Try this |
-|---|---|
-| **"App not installed"** | You need Android 8.0 or newer and some free space. Download the file again in case it was cut short |
-| **Home still opens the old screen** | Settings › Home screen › Stock home screen › **Open**, then choose Swift Launcher |
-| **Speed shows "--"** | Tap **GPS** on the home screen to run the **GPS check**. It says what's wrong. Usually GPS just isn't ready: allow location, go outside, and wait a few minutes. Check that the GPS antenna is connected |
-| **Speed doesn't match my dial** | Settings › Speed and drive › **Match my speedometer** |
-| **Weather or prayer says "Waiting for GPS"** | They need your position once. Drive or park under open sky |
-| **Weather card is missing, or "Map offline"** | They need internet, and come back by themselves. Connect the head unit to a hotspot or SIM. Wireless CarPlay often uses the head unit's Wi-Fi, so it can be offline while CarPlay is on |
-| **Prayer times aren't showing** | Turn them on in Settings › Clock and cards. They show on the **Glance** home screen |
-| **CarPlay button does nothing** | Swift Launcher doesn't include CarPlay. Install a CarPlay app for your unit, then hold the button and pick it |
-| **CarPlay button opens Settings** | Fixed in 0.9.2. If it still happens, hold the button and pick the CarPlay app again |
-| **Music buttons do nothing** | Allow **Song names** on the checklist, if your head unit offers it. While wireless CarPlay is on, use the music controls in CarPlay |
-| **No song name** | Allow **Song names** on the checklist |
-| **No welcome voice** | Press Home after starting. Then try Settings › Welcome voice › **▶ Test**. If that's silent, check **Voice** on the checklist. **Get it** means no speaking voice is installed: get **Speech Services by Google** from the Play Store. The app then uses it by itself |
-| **Launcher doesn't come back when the car starts** | Allow **Comes back on start** and **Runs in background** |
-| **Trips are missing** | Check that **Record drives** is on, and allow **Runs in background** |
-| **A trip has the wrong time** | The head unit's clock can be wrong after a full power cut until it corrects itself |
-| **No km per litre yet** | It needs two full tanks |
-| **0–100 timer starts while parked** | Fixed in 0.9.1. Install the latest version over yours |
-| **Timer appears a moment after I launch** | Normal. It waits until you pass 12 km/h, then counts from when you first rolled |
-| **"GPS reading missed. Run cancelled"** | GPS dropped out. Try somewhere with open sky |
-| **Night look at the wrong time** | Settings › Theme, and choose Day or Night |
+Then find your problem below and tap it.
 
-## Report a bug
+## Setup
 
-[Open a report here](https://github.com/ibii4466/swift-launcher/issues/new/choose). You need a free GitHub account. Please include:
+<details>
+<summary><b>"App not installed"</b></summary>
+<br>
 
-- your car and head unit (brand, model, Android version, screen size)
-- the app version, shown at the bottom of Settings
-- what you did, what happened, and what you expected
-- a photo of **Settings › Head unit info**, and a short video if you can
+You need Android 8.0 or newer and some free space. Download the file again in case it was cut short.
+</details>
 
-**Reports are public.** Don't post your home address, number plate, or a map of your route.
+<details>
+<summary><b>Home still opens the old screen</b></summary>
+<br>
 
-I build this in my free time, so replies can take a while. Please don't send bugs in Instagram DMs; they get lost.
+Settings › Home screen › Stock home screen › **Open**, then choose Swift Launcher.
+</details>
 
-## Remove it
+<details>
+<summary><b>It doesn't come back when the car starts</b></summary>
+<br>
 
-See [Go back or uninstall](GUIDE.md#13-go-back-or-uninstall).
+Allow **Runs in background**, and **Comes back on start** if your head unit asks for it.
+</details>
+
+## Speed and GPS
+
+<details>
+<summary><b>Speed shows "--"</b></summary>
+<br>
+
+The head unit has no GPS position. Tap **GPS** on the home screen to run the **GPS check**.
+
+- **Under a roof?** Go outside and wait up to 3 minutes.
+- **No satellites heard, even outside?** The GPS antenna is probably unplugged, loose or covered by metal. Check the plug behind the head unit.
+- **CarPlay maps work but this doesn't?** CarPlay can use your phone's GPS. Swift Launcher needs the head unit's own.
+</details>
+
+<details>
+<summary><b>Speed doesn't match my dial</b></summary>
+<br>
+
+Settings › Speed and drive › **Match my speedometer**.
+</details>
+
+<details>
+<summary><b>The timer appears a moment after I launch</b></summary>
+<br>
+
+That's normal. It waits until you pass 12 km/h, then counts from when the car first rolled.
+</details>
+
+<details>
+<summary><b>"GPS reading missed. Run cancelled"</b></summary>
+<br>
+
+GPS dropped out for a moment. Try somewhere with open sky.
+</details>
+
+## CarPlay and music
+
+<details>
+<summary><b>The CarPlay button opens Settings, or does nothing</b></summary>
+<br>
+
+Install the latest version, because this was fixed in 0.9.2. If it still happens, hold the button and pick your CarPlay app again. Swift Launcher doesn't include CarPlay itself.
+</details>
+
+<details>
+<summary><b>The music buttons do nothing</b></summary>
+<br>
+
+- Allow **Song names** on the checklist, if your head unit offers it.
+- While CarPlay is connected, use the music buttons in CarPlay. Many head units turn Bluetooth music off then.
+</details>
+
+<details>
+<summary><b>No song name</b></summary>
+<br>
+
+Allow **Song names** on the checklist. If it says **Not on this head unit**, Android doesn't let apps read song names there. That's normal on low-memory units with Android 10 or older.
+</details>
+
+## Voice
+
+<details>
+<summary><b>No welcome voice</b></summary>
+<br>
+
+1. Press **Home** once after starting the car.
+2. Try Settings › Welcome voice › **▶ Test**.
+3. If you see **Get it**, install **Speech Services by Google** from the Play Store. The app then uses it by itself.
+</details>
+
+## Weather, map and prayer times
+
+<details>
+<summary><b>The weather card is missing</b></summary>
+<br>
+
+It hides when it has nothing recent to show, and comes back by itself. It needs internet and one GPS position. Wireless CarPlay often uses the head unit's Wi-Fi, so the unit can be offline while CarPlay is on.
+</details>
+
+<details>
+<summary><b>"Map needs internet" or "Map needs GPS"</b></summary>
+<br>
+
+The map needs both. **Navigate** still opens Google Maps.
+</details>
+
+<details>
+<summary><b>Prayer times aren't showing</b></summary>
+<br>
+
+Turn them on in Settings › Clock and cards. They show on the **Glance** home screen. They don't need internet, only a GPS position once.
+</details>
+
+## Trips and fuel
+
+<details>
+<summary><b>Trips are missing</b></summary>
+<br>
+
+Check that **Record drives** is on, and allow **Runs in background**.
+</details>
+
+<details>
+<summary><b>A trip has the wrong time</b></summary>
+<br>
+
+The head unit's clock can be wrong after a full power cut, until it corrects itself.
+</details>
+
+<details>
+<summary><b>No km per litre yet</b></summary>
+<br>
+
+It needs two full tanks.
+</details>
+
+## Look
+
+<details>
+<summary><b>The night look comes at the wrong time</b></summary>
+<br>
+
+Settings › Theme, and choose **Day** or **Night**.
+</details>
+
+---
+
+## Still stuck? Report it
+
+**[Open a report](https://github.com/ibii4466/swift-launcher/issues/new/choose)** (you need a free GitHub account) and include:
+
+1. A photo of **Settings › Head unit info**
+2. Your car
+3. What you did, and what happened
+
+**Reports are public,** so leave out your home address, number plate and any map of your route. I build this in my free time, so replies can take a while. Please don't send bugs in Instagram DMs, because they get lost there.

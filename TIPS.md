@@ -1,9 +1,9 @@
-# Tips and tricks
+# Tips
 
-Set these up while parked.
+Small things that make it better. Set them up while parked.
 
 ## Do these first
-1. **Fix every amber line** in Settings › the label at the top right. Several features need a permission before they work.
+1. **Fix every amber line** in Settings › the label at the top right. Several features need a permission before they work. If a line says **Not on this head unit**, skip it.
 2. **Match your speedometer.** With a passenger reading both screens at a steady speed, change Settings › Speed and drive › **Match my speedometer** until they agree. +4 to +6% usually does it.
 3. **Set your own warning speed.** The number turns red above it.
 4. **Change the top text** to your car's name, or leave it empty.
@@ -42,3 +42,7 @@ Set these up while parked.
 - Short phrases sound best. "Welcome to Swift Airlines" is the one I use.
 - Tap the voice button a few times. Each head unit has different voices.
 - Didn't hear it? Press **Home** once after starting the car.
+
+## If something looks wrong
+- **Tap GPS** on the home screen before blaming the app. It tells you if the head unit hears any satellites.
+- **Head unit info** in Settings shows the real Android version and what is missing.

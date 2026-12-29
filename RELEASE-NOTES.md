@@ -1,8 +1,29 @@
-# Release notes
+# What's new
 
-Newest first. Everything before 0.9.0 was tested only in my own car and never released.
+**Latest: 0.9.4 beta, 30 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
-## 0.9.4 beta (30 December 2026): a tidier home screen, and it only asks for what your head unit can do
+To update, install the new version over the old one. Your trips, fuel log and best times stay.
+
+## The short version
+
+Versions 0.9.2 to 0.9.4 came from putting the app in a second car, a Toyota Yaris. A different head unit showed what only worked in mine.
+
+| What went wrong | Why | What changed |
+|---|---|---|
+| The CarPlay button opened Settings | That head unit keeps CarPlay and Settings inside one app, and the button opened the first screen | Buttons now open the exact screen you pick |
+| The music buttons did nothing | Android hadn't given permission, and the app didn't say so | It asks when it can, and sends the command directly when it can't |
+| No welcome voice | No speaking voice was installed | A **Get it** button, and Google's voice is used by itself |
+| It was hard to tell what the head unit could do | It hides Android's settings and shows the wrong Android version | A new **Head unit info** page |
+| Speed stayed at "--" | The head unit's GPS heard no satellites | A new **GPS check** says so in plain words |
+| Empty weather and map cards | There was no GPS or internet | They hide by themselves, and a big clock fills the space |
+| Low memory on cheap head units | The live map kept running behind other apps | The map loads only when it's useful, and icons take less room |
+
+---
+
+## 0.9.4 beta: asks only for what your head unit can do
+*30 December 2026*
+
+<img src="images/clock-layout.png" alt="The new clock layout on a Toyota Yaris" width="70%">
 
 **Changed**
 - **Glance without weather, prayer times or a map:** a big clock fills the space, and the music card keeps its normal size. In 0.9.3 the music card stretched. The map bar now says what's missing: GPS or internet.
@@ -17,9 +38,10 @@ Newest first. Everything before 0.9.0 was tested only in my own car and never re
 - Tested on a FlyAudio T13 (Toyota Yaris): home screen, CarPlay button, voice and Bluetooth music buttons work. GPS features are untested there, because that car's GPS found no satellites.
 - Music buttons may not control songs playing through CarPlay. Use the buttons in CarPlay.
 
-**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+## 0.9.3 beta: lighter, smarter and easier to check
+*30 December 2026*
 
-## 0.9.3 beta (30 December 2026): lighter, smarter, and easier to check
+<img src="images/head-unit-info.png" alt="Head unit info" width="70%">
 
 **New**
 - **Head unit info** (Settings): the head unit's details, missing permissions, and buttons for Android's hidden settings pages, all on one screen. Handy to photograph for a bug report. It shows no serial number, location or trips.
@@ -34,12 +56,10 @@ Newest first. Everything before 0.9.0 was tested only in my own car and never re
 - Large photos for the Glass background are read at a smaller size, so they no longer run out of memory.
 
 **Known issues**
-- The new pages and the memory savings haven't been measured on a real head unit yet.
 - Some head units may still open their own menu from a "hidden Android page" button. Those say **Panel's own**.
 
-**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
-
-## 0.9.2 beta (30 December 2026): works better on other head units
+## 0.9.2 beta: works better on other head units
+*30 December 2026*
 
 Found by running it in a second car, a Toyota Yaris with a T13 head unit.
 
@@ -55,21 +75,25 @@ Found by running it in a second car, a Toyota Yaris with a T13 head unit.
 - On other head units the starting welcome message is "Welcome back". Your own message stays.
 
 **Known issues**
-- These fixes haven't been confirmed on the Yaris yet.
 - While wireless CarPlay is connected, some head units turn off Bluetooth music and Wi-Fi. Use the music controls in CarPlay. Weather and the map need a SIM or another connection.
 
-**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+---
 
-## 0.9.1 beta (28 December 2026): 0–100 timer fix
+## Older versions
+
+<details>
+<summary><b>0.9.1 beta (28 December 2026): 0–100 timer fix</b></summary>
+<br>
 
 **Fixed**
 - The 0–100 and 400 m timers no longer start by themselves while parked. GPS drift used to set them off. A run now counts once the car passes 12 km/h, and it's timed from when the car first rolled, so your old and new times can be compared.
 - 400 m runs now count the first few metres before the timer appears.
 - The SPEED label on the Test runs screen sits in the middle of its card.
+</details>
 
-**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
-
-## 0.9.0 beta (27 December 2026): fuel mileage, first public beta
+<details>
+<summary><b>0.9.0 beta (27 December 2026): fuel mileage, first public beta</b></summary>
+<br>
 
 **New**
 - **Fuel mileage:** a **Fuel** tab in Trips with km per litre for each full tank, the month's average, cost, litres and cost per km.
@@ -86,42 +110,70 @@ Found by running it in a second car, a Toyota Yaris with a T13 head unit.
 - The welcome voice fix in 0.8.1 has not yet been confirmed on a real cold start.
 - Fuel mileage has been checked with sample numbers, not yet over real full tanks.
 - Tested in one car only: Suzuki Swift GLX, HCT / Microntek head unit, Android 13.
+</details>
 
-## 0.8.1 (27 December 2026): trips end by themselves
+<details>
+<summary><b>0.8.1 (27 December 2026): trips end by themselves</b></summary>
+<br>
+
 - **Trips end when you park:** after 5 minutes standing still, even with the ignition on. The end time is when the car stopped. Moving again within 10 minutes carries on the same trip. Works without GPS too.
 - **Welcome voice:** no longer goes silent for hours after a full power cut set the head unit's clock wrong.
 - **Trip start times:** a trip begun while the clock was wrong now gets the right start time.
 - **PIN removed:** trip reports open directly.
+</details>
 
-## 0.8.0 (26 December 2026): Glass
+<details>
+<summary><b>0.8.0 (26 December 2026): Glass</b></summary>
+<br>
+
 - **Glass home screen:** frosted cards over a living sky, a big clock, Drive and Navigate buttons, and an app dock.
 - **Living sky:** follows the real sunrise and sunset, with an orange glow at each and stars and a moon at night. No internet needed.
 - **Your photo:** use your own picture as the background. It's dimmed at night.
 - **Tall screens:** clock on top, cards in the middle, dock at the bottom.
 - Glass replaces the older Pure screen.
+</details>
 
-## 0.7.2 (26 December 2026)
+<details>
+<summary><b>0.7.2 (26 December 2026)</b></summary>
+<br>
+
 - Fixed the night look after a quick key-off at night.
 - Fixed text fitting so labels can't redraw over and over.
+</details>
 
-## 0.7.1 (December 2026): preparing for other head units
+<details>
+<summary><b>0.7.1 (December 2026): preparing for other head units</b></summary>
+<br>
+
 - **Night look:** a brightness you set by hand no longer counts as headlights on.
 - **Location:** weather and prayer times wait for GPS instead of guessing a city.
 - **Play and pause:** the button shows whether music is playing in any app.
 - **No web component:** the map becomes "Tap to open Maps" instead of the screen closing.
 - **Test runs:** a damaged saved run is skipped instead of closing the screen.
+</details>
 
-## 0.7.0 (December 2026): new trip reports
+<details>
+<summary><b>0.7.0 (December 2026): new trip reports</b></summary>
+<br>
+
 - **Week, Month and Year** with ‹ › to go back in time.
 - **Week:** km each day, average line, longest drive and busiest day.
 - **Month:** a calendar shaded by km, with "on pace for".
 - **Year:** km each month, busiest and quietest month.
 - The driving score is hidden unless you turn it on.
+</details>
 
-## 0.6.0 (December 2026): colours
+<details>
+<summary><b>0.6.0 (December 2026): colours</b></summary>
+<br>
+
 - **Classic, Red sport, Sand and Teal** for Glance and Sport, each with a day and night look.
+</details>
 
-## 0.5.x (December 2026)
+<details>
+<summary><b>0.5.x (December 2026)</b></summary>
+<br>
+
 - **Drive screen:** one big speedometer and four numbers.
 - **Test runs:** 0–100, 60–100, 100–0 and 400 m with three simple steps, best times and last runs.
 - **Route replay:** a street map with the route coloured by speed, a bar to scrub, and replay speed.
@@ -130,8 +182,12 @@ Found by running it in a second car, a Toyota Yaris with a T13 head unit.
 - **Welcome voice:** works after a short key-off, and with Bluetooth music open.
 - **Text fits** on every screen size, including 4:3 screens.
 - **Equaliser removed:** the head unit doesn't let apps change its sound, so it did nothing you could hear.
+</details>
 
-## 0.4.0 (December 2026)
+<details>
+<summary><b>0.4.0 (December 2026)</b></summary>
+<br>
+
 - **Glance and Sport** home screens.
 - **Trips** recorded in the background, with a driving score.
 - **All apps** list with letters to jump, and hold for options.
@@ -139,6 +195,13 @@ Found by running it in a second car, a Toyota Yaris with a T13 head unit.
 - **"--" in tunnels** instead of a frozen speed.
 - Built to support more kinds of head unit and screen shapes.
 - Now needs Android 8.0.
+</details>
 
-## 0.1 to 0.3 (22 December 2026)
+<details>
+<summary><b>0.1 to 0.3 (22 December 2026)</b></summary>
+<br>
+
 - The first home screen: speed, map, music, service card and app buttons, then the welcome voice, prayer times and the first 0–100 timer.
+</details>
+
+*Everything before 0.9.0 was tested only in my own car and never released.*

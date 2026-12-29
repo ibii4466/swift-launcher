@@ -1,21 +1,15 @@
-# Swift Launcher: full guide
+# Guide
 
-For version 0.9.4 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
+For version 0.9.4 beta. New here? Sections 1 and 2 are all you need to get started.
 
-**Contents**
-1. [Install](#1-install)
-2. [First setup](#2-first-setup)
-3. [The home screens](#3-the-home-screens)
-4. [App buttons and All apps](#4-app-buttons-and-all-apps)
-5. [Speed](#5-speed)
-6. [Drive screen](#6-drive-screen)
-7. [Test runs: 0–100 and more](#7-test-runs-0100-and-more)
-8. [Trips and route replay](#8-trips-and-route-replay)
-9. [Fuel mileage](#9-fuel-mileage)
-10. [Settings, page by page](#10-settings-page-by-page)
-11. [What works on which head unit](#11-what-works-on-which-head-unit)
-12. [Privacy](#12-privacy)
-13. [Go back to your old home screen, or uninstall](#13-go-back-or-uninstall)
+| Start | Use it | Understand it |
+|---|---|---|
+| [1. Install](#1-install) | [4. App buttons](#4-app-buttons-and-all-apps) | [10. Settings](#10-settings-page-by-page) |
+| [2. First setup](#2-first-setup) | [5. Speed](#5-speed) | [11. Head unit info and GPS check](#11-head-unit-info-and-gps-check) |
+| [3. Home screens](#3-the-home-screens) | [6. Drive screen](#6-drive-screen) | [12. Which head units work](#12-which-head-units-work) |
+| | [7. Test runs](#7-test-runs-0100-and-more) | [13. Privacy](#13-privacy) |
+| | [8. Trips](#8-trips-and-route-replay) | [14. Go back or uninstall](#14-go-back-or-uninstall) |
+| | [9. Fuel mileage](#9-fuel-mileage) | |
 
 ---
 
@@ -73,6 +67,10 @@ For everyday driving. Everything on one screen.
 | **Navigate** | Google Maps |
 | Song name | Your music app |
 | **All apps** | Every installed app |
+
+**Cards that hide themselves:** weather disappears when it has nothing recent to show, and prayer times wait for the first GPS position. If the map is offline too, a big clock fills the space. Everything comes back by itself.
+
+<img src="images/clock-layout.png" alt="Glance with a big clock, without weather, prayer times or a map" width="70%">
 
 ### Sport
 ![Sport](images/sport.png)
@@ -193,6 +191,8 @@ Drives are recorded by themselves, even while you use another app.
 
 ## 10. Settings, page by page
 
+![Settings](images/settings.png)
+
 | Page | What you can change |
 |---|---|
 | **Home screen** | Layout, Glass background, your photo, colours, top text, and the way back to the stock home screen |
@@ -202,6 +202,7 @@ Drives are recorded by themselves, even while you use another app.
 | **Next service** | What is due and the date, typed as YYYY-MM-DD. The card turns amber a week before |
 | **Speed and drive** | Match my speedometer, warning speed, opening Drive by itself |
 | **Trips and fuel** | Trip reports, recording, driving score, mileage and add fuel |
+| **Head unit info** | The head unit's details, permissions and GPS check. See [section 11](#11-head-unit-info-and-gps-check) |
 
 Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android settings**.
 
@@ -214,27 +215,69 @@ Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android setting
 
 **No equaliser:** head units like mine don't let apps change their sound. Use the head unit's own sound settings.
 
-## 11. What works on which head unit
+## 11. Head unit info and GPS check
 
-**Head unit info** (Settings › Head unit info) shows your head unit's details, missing permissions, and buttons for Android's hidden settings pages. If something doesn't work, a photo of it is the most useful thing to send. It shows no serial number, location or trips.
+Two pages that answer one question: **is it the app, or the head unit?**
 
-**Only the first column has been tested in a real car.** The others are what the app is built to do. If you try one, please [tell me how it went](https://github.com/ibii4466/swift-launcher/issues/new/choose).
+### Head unit info
+![Head unit info on a Toyota Yaris](images/head-unit-info.png)
 
-| Feature | HCT / Microntek (tested) | FYT, Teyes, TS10 / TS18 (not tested) | TS7, 8227L, others (not tested) |
-|---|---|---|---|
-| Home screens, speed, trips, test runs, weather | Yes | Should work | Should work |
-| Welcome when the car starts | First time the launcher opens | From the ignition signal | Backup: start-up or screen waking |
-| Goodbye | From the ignition signal | From the ignition signal | Not available |
-| Song name and buttons | Head unit's Bluetooth | Allow "Song names" | Allow "Song names" |
-| Night look | Headlight signal | Screen dimming or night mode | Screen dimming or night mode |
+Open it from **Settings › Head unit info**.
 
-**FlyAudio T13 (Toyota Yaris, really Android 8.1):** tested on 0.9.4. The home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons work. Song names aren't possible there. Speed and trips are untested, because that car's GPS found no satellites.
+**Why it's there:** head units often hide things. The one in the picture says it runs Android 15 on its own settings page, but apps really run on 8.1. Many also replace Android's settings with their own menu, so you can't find a permission the app needs.
 
-**Wireless CarPlay:** some head units turn off Bluetooth music and Wi-Fi while it's connected. Use the music controls in CarPlay, and use a SIM or another connection for weather and the map.
+| Column | What it tells you |
+|---|---|
+| **This panel** | The real Android version, chip, screen and free memory, and whether it's online |
+| **Permissions** | What's allowed, and a button for what isn't. **Not on this head unit** means Android doesn't offer it there, so there's nothing to fix |
+| **Hidden Android pages** | Buttons for Android's own pages, such as Text to speech. **Panel's own** means the maker's menu opens instead |
 
-Wide screens, 4:3 screens and tall (Tesla-style) screens are supported in the design, and tall screens stack the cards.
+Leave **Developer options** alone unless you know what you're changing.
 
-## 12. Privacy
+**Reporting a bug?** A photo of this page is the most useful thing to send. It shows no serial number, location or trips.
+
+### GPS check
+![GPS check](images/gps-check.png)
+
+Tap **GPS** at the top of the home screen, or **Test GPS** in Head unit info. Park under open sky and give it up to 3 minutes.
+
+**Why it's there:** speed, trips and the 0–100 timer all need the head unit's own GPS. CarPlay maps can use your phone's GPS instead, so they can look fine while the head unit hears nothing.
+
+| It says | What it means |
+|---|---|
+| **GPS is working** | All good |
+| **Looking for satellites** | Give it time, or move out from under a roof |
+| **No satellites heard** | The antenna is probably unplugged, loose or covered by metal |
+| **Signal too weak** | Move the antenna near the windscreen, or away from buildings |
+| **Location is switched off** or **isn't allowed** | Tap the card to fix it |
+
+## 12. Which head units work
+
+| Head unit | Tested in | What works |
+|---|---|---|
+| **HCT / Microntek**, Android 13 | Suzuki Swift GLX | Home screens, speed, trips, test runs, weather, voice, music buttons and night look |
+| **FlyAudio T13**, really Android 8.1 | Toyota Yaris | Home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons. No song names. Speed and trips are untested, because that car's GPS found no satellites |
+
+<details>
+<summary><b>Other head units: what to expect</b> (not tested yet)</summary>
+<br>
+
+| Feature | FYT, Teyes, TS10 / TS18 | TS7, 8227L and others |
+|---|---|---|
+| Home screens, speed, trips, test runs, weather | Should work | Should work |
+| Welcome when the car starts | From the ignition signal | When the unit starts or its screen wakes |
+| Goodbye | From the ignition signal | Not available |
+| Song name | Allow **Song names** | Allow **Song names**, if offered |
+| Night look | Screen dimming or night mode | Screen dimming or night mode |
+
+Wide, 4:3 and tall screens are supported in the design.
+</details>
+
+**Wireless CarPlay:** some head units turn off Bluetooth music and Wi-Fi while it's connected. Use the music buttons in CarPlay, and a SIM or another connection for weather and the map.
+
+[Tell me how it went on yours](https://github.com/ibii4466/swift-launcher/issues/new/choose)
+
+## 13. Privacy
 
 - **No account, no ads, and no server of mine.** Your trips, routes, fuel log and best times are saved on your head unit. The app doesn't send them to me.
 - **What does use the internet:**
@@ -246,7 +289,7 @@ Wide screens, 4:3 screens and tall (Tesla-style) screens are supported in the de
 
 **Permissions it asks for:** location (speed and trips), notification access (song names), display over other apps (coming back on start), and running in the background (recording drives).
 
-## 13. Go back or uninstall
+## 14. Go back or uninstall
 
 **Go back to your old home screen:** Settings › Home screen › Stock home screen › **Open**, then choose your head unit's own launcher.
 
