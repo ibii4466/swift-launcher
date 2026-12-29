@@ -1,6 +1,6 @@
 # Swift Launcher: full guide
 
-For version 0.9.3 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
+For version 0.9.4 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
 
 **Contents**
 1. [Install](#1-install)
@@ -47,8 +47,8 @@ Do this once, parked, with the engine on and a view of the sky.
 | **Location** | Speed, trips, test runs, weather, prayer times | Tap **Allow** |
 | **Home screen** | Opens Swift Launcher when you press Home | Tap **Set** |
 | **Runs in background** | Records drives while you use another app | Tap **Allow** |
-| **Comes back on start** | Brings the home screen back when the car starts | Tap **Allow** |
-| **Song names** | Shows the song that's playing. On most head units the music buttons need it too | Tap **Allow** |
+| **Comes back on start** | Brings the home screen back when the car starts | Tap **Allow** (only needed on Android 10 and newer) |
+| **Song names** | Shows the song that's playing. On most head units the music buttons need it too | Tap **Allow**. "Not on this head unit" is normal on low-memory units with Android 10 or older |
 | **Voice** | Welcome and goodbye | Tap **Get it** and install **Speech Services by Google** (free) |
 | **Ignition signal** | Knowing when the car starts | Nothing to tap. "Using backup" is normal on some units |
 | **Headlights** | Night look with your lights | Nothing to tap. "Sunset backup" means it follows sunset instead |
@@ -228,7 +228,7 @@ Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android setting
 | Song name and buttons | Head unit's Bluetooth | Allow "Song names" | Allow "Song names" |
 | Night look | Headlight signal | Screen dimming or night mode | Screen dimming or night mode |
 
-**T13 (Toyota Yaris):** the home screens, All apps, settings and colours worked on 0.9.1. The 0.9.2 fixes for the CarPlay button, music buttons and voice still need a retest there.
+**FlyAudio T13 (Toyota Yaris, really Android 8.1):** tested on 0.9.4. The home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons work. Song names aren't possible there. Speed and trips are untested, because that car's GPS found no satellites.
 
 **Wireless CarPlay:** some head units turn off Bluetooth music and Wi-Fi while it's connected. Use the music controls in CarPlay, and use a SIM or another connection for weather and the map.
 

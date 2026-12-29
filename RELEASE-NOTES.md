@@ -2,6 +2,23 @@
 
 Newest first. Everything before 0.9.0 was tested only in my own car and never released.
 
+## 0.9.4 beta (30 December 2026): a tidier home screen, and it only asks for what your head unit can do
+
+**Changed**
+- **Glance without weather, prayer times or a map:** a big clock fills the space, and the music card keeps its normal size. In 0.9.3 the music card stretched. The map bar now says what's missing: GPS or internet.
+- **Permissions:** low-memory head units on Android 10 or older can't give apps notification access, so Swift Launcher no longer asks for "Song names" there. "Comes back on start" is only asked for on Android 10 and newer, where it's needed.
+- **Music buttons** on those head units send the play, next or previous command straight away.
+- The play button follows your colour set.
+
+**Fixed**
+- **Welcome voice:** if the head unit's own speech engine is missing or doesn't start, the app uses Speech Services by Google when it's installed, without you choosing it in Android's settings.
+
+**Known issues**
+- Tested on a FlyAudio T13 (Toyota Yaris): home screen, CarPlay button, voice and Bluetooth music buttons work. GPS features are untested there, because that car's GPS found no satellites.
+- Music buttons may not control songs playing through CarPlay. Use the buttons in CarPlay.
+
+**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+
 ## 0.9.3 beta (30 December 2026): lighter, smarter, and easier to check
 
 **New**
