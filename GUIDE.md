@@ -1,6 +1,6 @@
 # Guide
 
-For version 0.9.4 beta. New here? Sections 1 and 2 are all you need to get started.
+For version 0.9.5 beta. New here? Sections 1 and 2 are all you need to get started.
 
 | Start | Use it | Understand it |
 |---|---|---|
@@ -98,7 +98,14 @@ The words at the top left are yours to change, or leave empty to hide: **Setting
 
 **Change a button:** press and hold it, then pick another app. You can also pick **Trips and reports**, **Add fuel** or **Launcher settings**, or reset it to the default.
 
-**All apps** shows everything installed, in large icons.
+**All apps** shows everything installed, in large icons. Two buttons at the top change the view:
+
+- **A to Z:** the apps you open most are in a row on top, then every app by name. Tap a letter to jump.
+- **Groups:** Phone, Music and video, Car and maps, Internet, and Tools.
+
+<img src="images/all-apps-groups.png" alt="All apps in groups" width="70%">
+
+A dimmed app, often the camera, can only be opened from the head unit's own home screen. The maker decided that, and Swift Launcher can't change it. The count of which apps you open stays on the head unit.
 - **Jump:** tap a letter on the right.
 - **Press and hold an app** to put it on a home button (1 to 6), hide it from the list, or open Android's app info.
 - **Hidden apps:** tap **Show hidden** to see them again. That button only appears once something is hidden.

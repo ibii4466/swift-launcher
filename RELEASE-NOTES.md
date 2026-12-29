@@ -1,12 +1,12 @@
 # What's new
 
-**Latest: 0.9.4 beta, 30 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
+**Latest: 0.9.5 beta, 30 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
 To update, install the new version over the old one. Your trips, fuel log and best times stay.
 
 ## The short version
 
-Versions 0.9.2 to 0.9.4 came from putting the app in a second car, a Toyota Yaris. A different head unit showed what only worked in mine.
+Versions 0.9.2 to 0.9.5 came from putting the app in a second car, a Toyota Yaris. A different head unit showed what only worked in mine.
 
 | What went wrong | Why | What changed |
 |---|---|---|
@@ -17,8 +17,24 @@ Versions 0.9.2 to 0.9.4 came from putting the app in a second car, a Toyota Yari
 | Speed stayed at "--" | The head unit's GPS heard no satellites | A new **GPS check** says so in plain words |
 | Empty weather and map cards | There was no GPS or internet | They hide by themselves, and a big clock fills the space |
 | Low memory on cheap head units | The live map kept running behind other apps | The map loads only when it's useful, and icons take less room |
+| The camera button said the app wasn't installed | The maker lets only its own home screen open it | It's dimmed, and tapping it says so |
 
 ---
+
+## 0.9.5 beta: a cleaner All apps page
+*30 December 2026*
+
+<img src="images/all-apps.png" alt="The new All apps page on a Toyota Yaris" width="70%">
+
+**Changed**
+- **All apps** has bigger icons and no coloured boxes. The apps you open most sit in a row on top. Until there's enough to go on, that row shows the apps on your home buttons.
+- **Groups:** a new button at the top sorts your apps into Phone, Music and video, Car and maps, Internet and Tools. The page remembers which view you used last.
+- The number of apps in a row follows the size of the screen.
+
+**Fixed**
+- Some head units let only their own home screen open certain apps, often the cameras. Those are now dimmed, and tapping one says so. Before, it said the app wasn't installed.
+
+The count of which apps you open stays on the head unit.
 
 ## 0.9.4 beta: asks only for what your head unit can do
 *30 December 2026*

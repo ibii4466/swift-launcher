@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Version 0.9.4 beta</b> &nbsp;·&nbsp; Android 8.0 or newer &nbsp;·&nbsp; 0.3 MB &nbsp;·&nbsp; Free, no ads, no account
+  <b>Version 0.9.5 beta</b> &nbsp;·&nbsp; Android 8.0 or newer &nbsp;·&nbsp; 0.3 MB &nbsp;·&nbsp; Free, no ads, no account
 </p>
 
 <p align="center">
