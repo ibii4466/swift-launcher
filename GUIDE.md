@@ -1,6 +1,6 @@
 # Swift Launcher: full guide
 
-For version 0.9.2 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
+For version 0.9.3 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
 
 **Contents**
 1. [Install](#1-install)
@@ -44,7 +44,7 @@ Do this once, parked, with the engine on and a view of the sky.
 
 | Line | What it's for | If it isn't green |
 |---|---|---|
-| **GPS** | Speed, trips, test runs, weather, prayer times | Tap **Allow** |
+| **Location** | Speed, trips, test runs, weather, prayer times | Tap **Allow** |
 | **Home screen** | Opens Swift Launcher when you press Home | Tap **Set** |
 | **Runs in background** | Records drives while you use another app | Tap **Allow** |
 | **Comes back on start** | Brings the home screen back when the car starts | Tap **Allow** |
@@ -53,8 +53,8 @@ Do this once, parked, with the engine on and a view of the sky.
 | **Ignition signal** | Knowing when the car starts | Nothing to tap. "Using backup" is normal on some units |
 | **Headlights** | Night look with your lights | Nothing to tap. "Sunset backup" means it follows sunset instead |
 
-4. Wait for the green **GPS ●** at the top of the home screen. The first fix can take a few minutes.
-5. Weather, smog and maps need internet, from a hotspot or a SIM.
+4. Wait for the green **GPS ●** at the top of the home screen. The first fix can take a few minutes. If it stays on **GPS …**, tap it to run the **GPS check**.
+5. Weather, smog and maps need internet, from a hotspot or a SIM. The weather card hides itself when it has nothing recent to show, and comes back by itself. Prayer times don't need internet, only a GPS position once.
 
 ## 3. The home screens
 
@@ -215,6 +215,8 @@ Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android setting
 **No equaliser:** head units like mine don't let apps change their sound. Use the head unit's own sound settings.
 
 ## 11. What works on which head unit
+
+**Head unit info** (Settings › Head unit info) shows your head unit's details, missing permissions, and buttons for Android's hidden settings pages. If something doesn't work, a photo of it is the most useful thing to send. It shows no serial number, location or trips.
 
 **Only the first column has been tested in a real car.** The others are what the app is built to do. If you try one, please [tell me how it went](https://github.com/ibii4466/swift-launcher/issues/new/choose).
 

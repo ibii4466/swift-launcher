@@ -2,6 +2,26 @@
 
 Newest first. Everything before 0.9.0 was tested only in my own car and never released.
 
+## 0.9.3 beta (30 December 2026): lighter, smarter, and easier to check
+
+**New**
+- **Head unit info** (Settings): the head unit's details, missing permissions, and buttons for Android's hidden settings pages, all on one screen. Handy to photograph for a bug report. It shows no serial number, location or trips.
+- **GPS check:** tap **GPS** on the home screen, or **Test GPS** in Head unit info. It shows how many satellites the head unit hears and says in plain words what's wrong.
+- **Cards that hide themselves:** weather disappears when there's no reading from the last 3 hours, and comes back when there is one. Prayer times wait for the first GPS position. On Glance, an offline map shrinks to a slim bar and the music card grows.
+
+**Lighter and faster**
+- The live map is only loaded when there's internet. It's closed after another app has been in front for 2 minutes, or sooner if the head unit runs short of memory.
+- App icons are kept at the size they're shown, not at full size.
+- The speed number is only redrawn when it changes. The home screen stops redrawing while another app is in front.
+- Today's distance no longer reads the whole trip file every 30 seconds, and logs are written in the background.
+- Large photos for the Glass background are read at a smaller size, so they no longer run out of memory.
+
+**Known issues**
+- The new pages and the memory savings haven't been measured on a real head unit yet.
+- Some head units may still open their own menu from a "hidden Android page" button. Those say **Panel's own**.
+
+**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+
 ## 0.9.2 beta (30 December 2026): works better on other head units
 
 Found by running it in a second car, a Toyota Yaris with a T13 head unit.
