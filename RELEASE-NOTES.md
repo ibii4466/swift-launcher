@@ -2,6 +2,27 @@
 
 Newest first. Everything before 0.9.0 was tested only in my own car and never released.
 
+## 0.9.2 beta (30 December 2026): works better on other head units
+
+Found by running it in a second car, a Toyota Yaris with a T13 head unit.
+
+**Fixed**
+- **CarPlay button opened Settings.** Some head units keep CarPlay, Android Auto and Settings inside one app, and the button opened the first of them. Home buttons now remember the exact screen you pick. Buttons you already set are matched by name, so you shouldn't need to set them again.
+- **Icons:** those apps now show their own icon, if the head unit gives them one.
+- **Music buttons did nothing** when Android hadn't given permission. The first press now takes you to that permission, and you get a message if no music app answers.
+- **Welcome voice:** if the head unit has no speaking voice, you get a **Get it** button instead of a dead **Change** button.
+
+**Changed**
+- On head units it doesn't know, the app looks for CarPlay, Bluetooth music and phone by name.
+- The weather card says "Needs internet", because a hotspot works as well as a SIM.
+- On other head units the starting welcome message is "Welcome back". Your own message stays.
+
+**Known issues**
+- These fixes haven't been confirmed on the Yaris yet.
+- While wireless CarPlay is connected, some head units turn off Bluetooth music and Wi-Fi. Use the music controls in CarPlay. Weather and the map need a SIM or another connection.
+
+**To update:** install the new APK over the old one. Your trips, fuel log and best times stay.
+
 ## 0.9.1 beta (28 December 2026): 0–100 timer fix
 
 **Fixed**

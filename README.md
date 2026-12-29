@@ -4,10 +4,10 @@
 
 Built by [Driven by Ibrahim](https://instagram.com/driven.ibrahim) with the help of Claude, for my own Suzuki Swift.
 
-## [⬇ Download SwiftLauncher.apk (beta 0.9.1)](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
+## [⬇ Download SwiftLauncher.apk (beta 0.9.2)](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
 > **This is a beta. Use it at your own risk.**
-> So far it has only been tested in one car: a Suzuki Swift GLX with an HCT / Microntek head unit (Android 13, 1024×600). It is built to support other Android head units too, but nobody has confirmed those yet. You can switch back to your old home screen at any time.
+> So far it has only been tested in one car: a Suzuki Swift GLX with an HCT / Microntek head unit (Android 13, 1024×600). It also runs on a T13 head unit in a Toyota Yaris (1280×720), where I found problems with the CarPlay button, music buttons and voice. Version 0.9.2 is meant to fix those, but it hasn't been retested there yet. Other head units haven't been confirmed. You can switch back to your old home screen at any time.
 
 ![Glance home screen](images/glance-classic.png)
 

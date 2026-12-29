@@ -9,11 +9,13 @@ Start with **Settings › the label at the top right**. It lists what's missing,
 | **Speed shows "--"** | GPS isn't ready. Allow location, go outside, and wait a few minutes. Check that the GPS antenna is connected |
 | **Speed doesn't match my dial** | Settings › Speed and drive › **Match my speedometer** |
 | **Weather or prayer says "Waiting for GPS"** | They need your position once. Drive or park under open sky |
-| **"Needs mobile data" or "Map offline"** | Connect the head unit to a hotspot or SIM |
+| **"Needs internet" or "Map offline"** | Connect the head unit to a hotspot or SIM. Wireless CarPlay often uses the head unit's Wi-Fi, so it can be offline while CarPlay is on |
 | **Prayer times aren't showing** | Turn them on in Settings › Clock and cards. They show on the **Glance** home screen |
 | **CarPlay button does nothing** | Swift Launcher doesn't include CarPlay. Install a CarPlay app for your unit, then hold the button and pick it |
+| **CarPlay button opens Settings** | Fixed in 0.9.2. If it still happens, hold the button and pick the CarPlay app again |
+| **Music buttons do nothing** | Allow **Song names** on the checklist. While wireless CarPlay is on, use the music controls in CarPlay |
 | **No song name** | Allow **Song names** on the checklist |
-| **No welcome voice** | Press Home after starting. Then try Settings › Welcome voice › **▶ Test**. If that's silent, check **Voice** on the checklist |
+| **No welcome voice** | Press Home after starting. Then try Settings › Welcome voice › **▶ Test**. If that's silent, check **Voice** on the checklist. **Get it** means no speaking voice is installed: get **Speech Services by Google** from the Play Store |
 | **Launcher doesn't come back when the car starts** | Allow **Comes back on start** and **Runs in background** |
 | **Trips are missing** | Check that **Record drives** is on, and allow **Runs in background** |
 | **A trip has the wrong time** | The head unit's clock can be wrong after a full power cut until it corrects itself |

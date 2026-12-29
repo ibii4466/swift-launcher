@@ -1,6 +1,6 @@
 # Swift Launcher: full guide
 
-For version 0.9.1 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
+For version 0.9.2 (beta). Short on time? Read sections 1 to 3, then [Tips and tricks](TIPS.md).
 
 **Contents**
 1. [Install](#1-install)
@@ -48,8 +48,8 @@ Do this once, parked, with the engine on and a view of the sky.
 | **Home screen** | Opens Swift Launcher when you press Home | Tap **Set** |
 | **Runs in background** | Records drives while you use another app | Tap **Allow** |
 | **Comes back on start** | Brings the home screen back when the car starts | Tap **Allow** |
-| **Song names** | Shows the song that's playing | Tap **Allow** |
-| **Voice** | Welcome and goodbye | Tap **Fix**, then set up a text-to-speech voice |
+| **Song names** | Shows the song that's playing. On most head units the music buttons need it too | Tap **Allow** |
+| **Voice** | Welcome and goodbye | Tap **Get it** and install **Speech Services by Google** (free) |
 | **Ignition signal** | Knowing when the car starts | Nothing to tap. "Using backup" is normal on some units |
 | **Headlights** | Night look with your lights | Nothing to tap. "Sunset backup" means it follows sunset instead |
 
@@ -206,7 +206,8 @@ Drives are recorded by themselves, even while you use another app.
 Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android settings**.
 
 **Welcome voice in detail**
-- It starts as "Welcome to Swift". Type anything you like and tap **▶ Test**.
+- It starts as "Welcome to Swift", or "Welcome back" on other head units. Type anything you like and tap **▶ Test**.
+- If it says no speaking voice is installed, tap **Get it** and install **Speech Services by Google** from the Play Store, then come back.
 - Tap the voice button to go through the voices on your head unit. Each tap plays a sample.
 - It speaks once per start. On HCT / Microntek units it speaks the first time Swift Launcher opens after a start, so press **Home** if it's quiet.
 - Goodbye only works if your head unit tells apps that the key was turned off, and some units cut the sound first.
@@ -224,6 +225,10 @@ Along the bottom: **Wi-Fi**, **Pair a phone**, **Display** and **Android setting
 | Goodbye | From the ignition signal | From the ignition signal | Not available |
 | Song name and buttons | Head unit's Bluetooth | Allow "Song names" | Allow "Song names" |
 | Night look | Headlight signal | Screen dimming or night mode | Screen dimming or night mode |
+
+**T13 (Toyota Yaris):** the home screens, All apps, settings and colours worked on 0.9.1. The 0.9.2 fixes for the CarPlay button, music buttons and voice still need a retest there.
+
+**Wireless CarPlay:** some head units turn off Bluetooth music and Wi-Fi while it's connected. Use the music controls in CarPlay, and use a SIM or another connection for weather and the map.
 
 Wide screens, 4:3 screens and tall (Tesla-style) screens are supported in the design, and tall screens stack the cards.
 
