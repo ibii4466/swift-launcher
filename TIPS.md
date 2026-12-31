@@ -4,11 +4,17 @@ Small things that make it better. Set them up while parked.
 
 ## Do these first
 1. **Fix every amber line** in Settings › the label at the top right. Several features need a permission before they work. If a line says **Not on this head unit**, skip it.
-2. **Match your speedometer.** With a passenger reading both screens at a steady speed, change Settings › Speed and drive › **Match my speedometer** until they agree. +4 to +6% usually does it.
+2. **Match your speedometer.** With a passenger reading both screens at a steady speed, change Settings › Speed and drive › **Match my speedometer** until they agree. It starts at +3%, close to true GPS speed.
 3. **Set your own warning speed.** The number turns red above it.
 4. **Change the top text** to your car's name, or leave it empty.
 
+## Which home screen?
+- **Every day:** Glance. **Motorway trips:** Highway. **Traffic and errands:** City. **A closed road:** Sport. **Parked, or just calm:** Glass.
+- Changing takes a few taps in Settings › Home screen, and nothing gets lost.
+- On Highway and City, put the apps on the side nearest your hand.
+
 ## Faster every day
+- **Tap the song** for big music buttons.
 - **Tap your speed** to open Trips. Tap **Today** for today's drives, and **Service** to edit the next service.
 - **Hold any app button** to swap it. Good ones to add: **Add fuel** and **Trips and reports**.
 - **Hold an app in All apps** to put it on a button or hide it. Hiding the apps you never use makes the list much shorter.
@@ -23,7 +29,7 @@ Small things that make it better. Set them up while parked.
 
 ## Correct fuel mileage
 - Fill to the same point each time, such as the first click of the pump.
-- Add the fill-up **at the pump**, so the km are split in the right place.
+- Tap **Add** on the Last tank card **at the pump**, so the km are split in the right place.
 - Always add top-ups with **Filled to full** turned off. A missed top-up makes mileage look too good.
 - One tank can mislead. Look at the month's average.
 
@@ -34,7 +40,8 @@ Small things that make it better. Set them up while parked.
 - Sharing a replay? Show the middle of the drive, not the start or end, so you don't show your home.
 
 ## Looks
-- **Red sport** at night and **Sand** by day both look great on camera.
+- **Red sport** or **Gold** at night and **Sand** by day look great on camera.
+- The music wave only moves while a song plays, so start one before you film.
 - **Glass** with your own photo: use a wide photo with a calm area in the middle, where the clock sits.
 - Leave Theme on **Auto**, so it goes dark with your headlights or after sunset.
 

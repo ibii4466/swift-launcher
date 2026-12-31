@@ -1,23 +1,45 @@
 # What's new
 
-**Latest: 0.9.5 beta, 30 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
+**Latest: 0.9.6 beta, 31 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
-To update, install the new version over the old one. Your trips, fuel log and best times stay.
+To update, install the new version over the old one. [How to](INSTALL.md#update-an-older-version) Your trips, fuel log and best times stay.
 
-## The short version
+## 0.9.6 beta: two new home screens, a music wave and your last tank
+*31 December 2026*
 
-Versions 0.9.2 to 0.9.5 came from putting the app in a second car, a Toyota Yaris. A different head unit showed what only worked in mine.
+| Highway | City |
+|---|---|
+| ![Highway](images/highway.png) | ![City](images/city-day.png) |
 
-| What went wrong | Why | What changed |
-|---|---|---|
-| The CarPlay button opened Settings | That head unit keeps CarPlay and Settings inside one app, and the button opened the first screen | Buttons now open the exact screen you pick |
-| The music buttons did nothing | Android hadn't given permission, and the app didn't say so | It asks when it can, and sends the command directly when it can't |
-| No welcome voice | No speaking voice was installed | A **Get it** button, and Google's voice is used by itself |
-| It was hard to tell what the head unit could do | It hides Android's settings and shows the wrong Android version | A new **Head unit info** page |
-| Speed stayed at "--" | The head unit's GPS heard no satellites | A new **GPS check** says so in plain words |
-| Empty weather and map cards | There was no GPS or internet | They hide by themselves, and a big clock fills the space |
-| Low memory on cheap head units | The live map kept running behind other apps | The map loads only when it's useful, and icons take less room |
-| The camera button said the app wasn't installed | The maker lets only its own home screen open it | It's dimmed, and tapping it says so |
+*Sample numbers and maps.*
+
+**New**
+- **Highway:** a home screen for long drives, with the biggest speed and your music.
+- **City:** a home screen for traffic and errands, with a bigger map and every app one tap away.
+- **Last tank** on every home screen: your km per litre, and whether it's better or worse than the tank before. **Add** opens the fill-up page (Glance, Sport and City).
+- **Music wave:** rows of dots move behind the music buttons while a song plays. The app doesn't listen to your music, it only knows play and pause. Turn it off in **Settings › Home screen › Music wave**.
+- **Music page:** tap the song for a big title, big buttons, the wave and your speed.
+- **Gold:** a fifth colour. Highway starts in it until you pick one.
+- **Apps on the left or right** for Highway and City, for both driving sides.
+
+**Changed**
+- The music buttons on Glance, Sport and Glass are bigger. Sport has a music card now, and its top speed moved into **This drive**.
+- Drive and the music page follow your colour.
+- Long song names scroll instead of being cut.
+- Tapping the song opens the music page. The **Music** button still opens your music app.
+- The speedometer match starts at +3% instead of +5%, closer to GPS. If you set your own value, it stays.
+- On tall screens, Glance, Sport and Glass are rearranged so everything fits.
+
+**Fixed**
+- **One top speed everywhere.** Drive and Trips could show different top speeds for the same drive. Now Drive, Trips, replay and Sport agree.
+- **Safer trips and fuel log.** A sudden power cut can no longer leave a half-written file.
+
+**Known issues**
+- Tested on the Suzuki Swift's head unit (HCT / Microntek), so far only while parked. Not yet tried on the Toyota Yaris or other head units.
+- The **Navigate** button covers part of Google's name on the small map.
+- If the app restarts in the middle of a song, the wave can stay still until the next play or pause.
+
+**New guide:** [Install, step by step](INSTALL.md), for anyone who hasn't installed an app this way before.
 
 ---
 
@@ -35,6 +57,21 @@ Versions 0.9.2 to 0.9.5 came from putting the app in a second car, a Toyota Yari
 - Some head units let only their own home screen open certain apps, often the cameras. Those are now dimmed, and tapping one says so. Before, it said the app wasn't installed.
 
 The count of which apps you open stays on the head unit.
+
+### Why 0.9.2 to 0.9.5 happened
+
+Versions 0.9.2 to 0.9.5 came from putting the app in a second car, a Toyota Yaris. A different head unit showed what only worked in mine.
+
+| What went wrong | Why | What changed |
+|---|---|---|
+| The CarPlay button opened Settings | That head unit keeps CarPlay and Settings inside one app, and the button opened the first screen | Buttons now open the exact screen you pick |
+| The music buttons did nothing | Android hadn't given permission, and the app didn't say so | It asks when it can, and sends the command directly when it can't |
+| No welcome voice | No speaking voice was installed | A **Get it** button, and Google's voice is used by itself |
+| It was hard to tell what the head unit could do | It hides Android's settings and shows the wrong Android version | A new **Head unit info** page |
+| Speed stayed at "--" | The head unit's GPS heard no satellites | A new **GPS check** says so in plain words |
+| Empty weather and map cards | There was no GPS or internet | They hide by themselves, and a big clock fills the space |
+| Low memory on cheap head units | The live map kept running behind other apps | The map loads only when it's useful, and icons take less room |
+| The camera button said the app wasn't installed | The maker lets only its own home screen open it | It's dimmed, and tapping it says so |
 
 ## 0.9.4 beta: asks only for what your head unit can do
 *30 December 2026*

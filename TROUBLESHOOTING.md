@@ -7,10 +7,22 @@ Then find your problem below and tap it.
 ## Setup
 
 <details>
-<summary><b>"App not installed"</b></summary>
+<summary><b>It won't install</b></summary>
 <br>
 
-You need Android 8.0 or newer and some free space. Download the file again in case it was cut short.
+- **"Can't install unknown apps":** tap **Settings** in that message and turn on **Allow from this source**.
+- **"App not installed":** download the file again in case it was cut short, and check for free space.
+- **"Problem parsing the package":** the head unit runs Android older than 8.0, or the download is broken.
+- **Play Protect warning:** if you downloaded it from this page, tap **More details**, then **Install anyway**.
+
+[All install problems](INSTALL.md#if-something-goes-wrong)
+</details>
+
+<details>
+<summary><b>"Restricted setting" when I allow Song names</b></summary>
+<br>
+
+Android 13 and newer can block this for apps from outside the Play Store. Open Android settings › Apps › Swift Launcher, tap the **three dots** at the top right, then **Allow restricted settings**. Go back and try again.
 </details>
 
 <details>
@@ -79,6 +91,15 @@ Install the latest version, because this was fixed in 0.9.2. If it still happens
 </details>
 
 <details>
+<summary><b>The music wave doesn't move</b></summary>
+<br>
+
+- It only moves while a song is playing. Press pause, then play.
+- Check that **Settings › Home screen › Music wave** is on.
+- If the app restarted in the middle of a song, it can stay still until the next play or pause.
+</details>
+
+<details>
 <summary><b>No song name</b></summary>
 <br>
 
@@ -116,7 +137,7 @@ The map needs both. **Navigate** still opens Google Maps.
 <summary><b>Prayer times aren't showing</b></summary>
 <br>
 
-Turn them on in Settings › Clock and cards. They show on the **Glance** home screen. They don't need internet, only a GPS position once.
+Turn them on in Settings › Clock and cards. They show on **Glance**, **Highway** and **City**. They don't need internet, only a GPS position once.
 </details>
 
 ## Trips and fuel
@@ -139,7 +160,14 @@ The head unit's clock can be wrong after a full power cut, until it corrects its
 <summary><b>No km per litre yet</b></summary>
 <br>
 
-It needs two full tanks.
+It needs two full tanks. Until then, the Last tank card counts the km on this tank.
+</details>
+
+<details>
+<summary><b>My top speed changed after updating to 0.9.6</b></summary>
+<br>
+
+Trips used to show plain GPS speed and Drive showed the speed matched to your dial. Now both use the matched one, so older trips can read a few km/h higher.
 </details>
 
 ## Look

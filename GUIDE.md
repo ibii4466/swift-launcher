@@ -1,6 +1,8 @@
 # Guide
 
-For version 0.9.5 beta. New here? Sections 1 and 2 are all you need to get started.
+For version 0.9.6 beta. New here? Start with **[Install, step by step](INSTALL.md)**, then come back to see what everything does.
+
+*Pictures use sample numbers and maps.*
 
 | Start | Use it | Understand it |
 |---|---|---|
@@ -15,16 +17,9 @@ For version 0.9.5 beta. New here? Sections 1 and 2 are all you need to get start
 
 ## 1. Install
 
-**You need** an Android head unit with Android 8.0 or newer.
+**[Install, step by step](INSTALL.md)** walks you through it: getting the file by Wi-Fi or USB stick, the warnings Android shows, making it your home screen, and what to do if something goes wrong.
 
-1. Get [SwiftLauncher.apk](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk) onto the head unit:
-   - **In the head unit's browser:** open the link and download it, or
-   - **By USB stick:** download it on a phone or laptop, copy it to the stick, and open it in the head unit's file manager.
-2. Tap the file. If Android says it can't install from this source, tap **Settings**, allow it, and go back.
-3. Android may warn you because the app isn't from the Play Store. Only continue if you downloaded it from this page.
-4. Press **Home**. Choose **Swift Launcher**, then **Always**.
-
-If Android doesn't ask which home app to use, open Swift Launcher from your app list, then go to **Settings › Home screen › Stock home screen › Open** and pick it there.
+Done it before? Download [SwiftLauncher.apk](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk), open it, press **Home** and choose **Swift Launcher › Always**.
 
 **Updating:** install the new APK over the old one. Don't uninstall first, because uninstalling deletes your trips and fuel log.
 
@@ -54,40 +49,81 @@ Do this once, parked, with the engine on and a view of the sky.
 
 Choose one in **Settings › Home screen › Layout**.
 
+| Layout | Made for |
+|---|---|
+| [**Glance**](#glance-the-default) | Everyday driving. Everything at a quick look |
+| [**Highway**](#highway) | Long drives. The biggest speed, and your music |
+| [**City**](#city) | Traffic and errands. A bigger map, every app one tap away |
+| [**Sport**](#sport) | Spirited driving. A round speedometer and the 0–100 timer |
+| [**Glass**](#glass) | Calm. Frosted cards over a living sky |
+
+![Home screen settings](images/settings-home-screen.png)
+
 ### Glance (the default)
 ![Glance](images/glance-classic.png)
-
-For everyday driving. Everything on one screen.
 
 | Tap this | It opens |
 |---|---|
 | Speed card | Trips |
+| **Last tank** | Your fuel history. **Add** is for the pump |
 | **Today** | Today's driving |
 | **Service** | The next service page |
 | **Navigate** | Google Maps |
-| Song name | Your music app |
+| Song name | The [music page](#music) |
 | **All apps** | Every installed app |
 
 **Cards that hide themselves:** weather disappears when it has nothing recent to show, and prayer times wait for the first GPS position. If the map is offline too, a big clock fills the space. Everything comes back by itself.
 
 <img src="images/clock-layout.png" alt="Glance with a big clock, without weather, prayer times or a map" width="70%">
 
+### Highway
+![Highway](images/highway.png)
+
+The speed takes up the left side, with heading, trip, time and last tank next to it. Prayer time, weather, a small map, today and service are on the right. Your music gets a wide bar, and your apps sit along the bottom. It starts in **Gold** until you pick a colour.
+
+<img src="images/highway-day.png" alt="Highway by day" width="70%">
+
+### City
+![City](images/city.png)
+
+A bigger map in the middle, with weather and prayer time above it. All eight buttons are at the side: your six apps, **Navigate** and **All apps**.
+
+<img src="images/city-day.png" alt="City by day" width="70%">
+
+**Left or right:** on Highway and City you can move the apps and cards to the other side with **Settings › Home screen › Apps and cards on**, so they're close to your hand.
+
 ### Sport
 ![Sport](images/sport.png)
 
-A round speedometer, this drive's distance, time and average, your top speed, and one big **Test runs** button showing your best 0–100. Tap **This drive** for Trips.
+A round speedometer, this drive's distance, time, average and top speed, your last tank, your music, and one big **Test runs** button showing your best 0–100. Tap **This drive** for Trips.
 
 ### Glass
 ![Glass](images/glass.png)
 
 Frosted cards over a living sky that follows the real sunrise and sunset, with stars and a moon at night. Or use your own photo: **Settings › Home screen › Glass background › My photo**. A landscape photo works best.
 
-### Colours
-Glance and Sport come in **Classic**, **Red sport**, **Sand** and **Teal**, each with a day and night version. Change them in **Settings › Home screen › Colours**.
+### Last tank
+Every home screen shows the km per litre of your last full tank.
 
-| Red sport | Teal | Sand | Day |
-|---|---|---|---|
-| ![Red sport](images/glance-red-sport.png) | ![Teal](images/glance-teal.png) | ![Sand](images/glance-sand.png) | ![Day](images/glance-day.png) |
+- **▲ better** or **▼ worse** compares it with the tank before. Under it are the two tanks before that, where there's room.
+- **Tap it** for your fuel history. **Add** (on Glance, Sport and City) opens the fill-up page.
+- It needs two full fill-ups. After the first one, it counts the km on this tank. See [Fuel mileage](#9-fuel-mileage).
+
+### Music
+![Music page](images/music-page.png)
+
+- **Tap the song** for the music page: a big title, big buttons and your speed. **Open music app** goes to the player itself.
+- **The wave** moves while a song plays and stops when you pause. It doesn't listen to your music. Turn it off in **Settings › Home screen › Music wave**.
+- **Long song names** scroll by.
+
+### Colours
+**Classic**, **Red sport**, **Sand**, **Teal** and **Gold**, each with a day and night version. Change them in **Settings › Home screen › Colours**. They also colour the Drive screen and the music page. Glass keeps its own colours.
+
+| Red sport | Teal | Sand |
+|---|---|---|
+| ![Red sport](images/glance-red-sport.png) | ![Teal](images/glance-teal.png) | ![Sand](images/glance-sand.png) |
+| **Gold** | **Classic** | **Classic, day** |
+| ![Gold](images/glance-gold.png) | ![Classic](images/glance-classic.png) | ![Day](images/glance-day.png) |
 
 Some colours always mean the same thing: **green** is on or working, **amber** is a warning, **red** speed means you're over the limit you set.
 
@@ -113,17 +149,17 @@ A dimmed app, often the camera, can only be opened from the head unit's own home
 ## 5. Speed
 
 - Speed comes from **GPS**, not from the car.
-- **Match my speedometer:** most car speedometers read a little high. This adds 0 to 12% so the screen agrees with your dial. It starts at +5%.
+- **Match my speedometer:** most car speedometers read a little high. This adds 0 to 12% so the screen agrees with your dial. It starts at +3%. If you set your own value in an older version, it stays.
 - **"--" instead of a number** means GPS is lost, for example in a tunnel.
 - **Red number:** you're above your warning speed. It starts at 120 km/h and can be set from 40 to 250.
 
-All of these are in **Settings › Speed and drive**. Trips and test runs always use the true GPS speed, not the matched one.
+All of these are in **Settings › Speed and drive**. **Top speed** is the same number in Drive, Trips, replay and on Sport, with the match included. Average speeds and test runs always use the true GPS speed.
 
 ## 6. Drive screen
 
 ![Drive](images/drive.png)
 
-One big dial, plus distance, driving time, average and top speed for this drive. Open it with the **Drive mode** button.
+One big dial, plus distance, driving time, average and top speed for this drive. It follows the colour you picked. Open it with the **Drive mode** button.
 
 To make it open by itself, turn on **Settings › Speed and drive › Open Drive by itself** and choose the speed. It's off by default.
 
@@ -187,7 +223,7 @@ Drives are recorded by themselves, even while you use another app.
 *Sample numbers.*
 
 1. Fill the tank **to full**.
-2. Open **Settings › Trips and fuel › + Add fuel**, or the **Fuel** tab in Trips.
+2. Tap **Add** on the Last tank card. On Highway and Glass, use **Settings › Trips and fuel › + Add fuel**, or the **Fuel** tab in Trips.
 3. Enter the litres and the price, **per litre** or **total**. Last time's price is filled in for you.
 4. Leave **Filled to full** on. Tap **Save fill-up**.
 5. Do the same at your next full tank. **Your first km per litre appears then.**
@@ -202,7 +238,7 @@ Drives are recorded by themselves, even while you use another app.
 
 | Page | What you can change |
 |---|---|
-| **Home screen** | Layout, Glass background, your photo, colours, top text, and the way back to the stock home screen |
+| **Home screen** | Layout, music wave, Glass background, your photo, colours, which side the apps are on (Highway and City), top text, and the way back to the stock home screen |
 | **Clock and cards** | 12 or 24-hour clock. Prayer times card (off by default; Karachi method, Hanafi Asr, worked out from GPS) |
 | **Theme** | **Auto** (follows headlights, or sunset), **Day** or **Night** |
 | **Welcome voice** | Welcome and goodbye on or off, your own words, the voice, and opening Swift Launcher when the car starts |
@@ -262,8 +298,8 @@ Tap **GPS** at the top of the home screen, or **Test GPS** in Head unit info. Pa
 
 | Head unit | Tested in | What works |
 |---|---|---|
-| **HCT / Microntek**, Android 13 | Suzuki Swift GLX | Home screens, speed, trips, test runs, weather, voice, music buttons and night look |
-| **FlyAudio T13**, really Android 8.1 | Toyota Yaris | Home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons. No song names. Speed and trips are untested, because that car's GPS found no satellites |
+| **HCT / Microntek**, Android 13 | Suzuki Swift GLX, up to 0.9.6 | Home screens, speed, trips, test runs, weather, voice, music buttons and night look |
+| **FlyAudio T13**, really Android 8.1 | Toyota Yaris, up to 0.9.5 | Home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons. No song names. Speed and trips are untested, because that car's GPS found no satellites |
 
 <details>
 <summary><b>Other head units: what to expect</b> (not tested yet)</summary>
