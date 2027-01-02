@@ -1,8 +1,32 @@
 # What's new
 
-**Latest: 0.9.6 beta, 31 December 2026** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
+**Latest: 0.9.7 beta, 2 January 2027** &nbsp;·&nbsp; [Download](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk)
 
 To update, install the new version over the old one. [How to](INSTALL.md#update-an-older-version) Your trips, fuel log and best times stay.
+
+## 0.9.7 beta: it sets itself up
+
+**New**
+- **First-time setup.** On a new install the app looks at the head unit, fills in the six buttons, asks for the permissions it needs one at a time, tests the music buttons and lets you pick a home screen. Every step can be skipped or finished later, and it gets out of the way if you drive off.
+- **Check my setup** in Settings: buttons, permissions, music, GPS, voice and internet on one page, each with a fix.
+- **iPhone or Android:** the first button is CarPlay or Android Auto. Choose it in the setup or in **Settings › Home screen › Your phone**. An app you picked yourself stays.
+- **City and Highway without internet:** the empty map box is now a big clock with the date. The map comes back by itself.
+
+**Changed**
+- **A trip starts at 10 km/h, or after about 150 metres of real driving at any speed** (a jam, a slow lane). Those first metres and their time count. Some head units show 3 to 5 km/h while parked; that no longer starts a trip, adds distance or keeps one open. A trip still ends after 5 minutes standing still.
+- Tunnels and weak GPS: the trip goes on for up to 30 minutes, and the straight line through the gap is added to the distance. A queue that moves less than about 60 metres in 5 minutes counts as standing still.
+- A head unit that corrects its clock during a drive no longer spoils the trip's times, and a drive across midnight counts for both days on the Today card.
+- Drives are kept for good (ones under 200 metres aren't saved), and the routes of the last 3,000. Before, drives older than 5 years and routes older than 6 months were dropped by date, so a head unit with a wrong clock could lose good ones.
+- If the app restarts during a drive, the way driven meanwhile is counted.
+- **Music buttons** try three ways on most head units, starting with the one the music test found. If nothing answers, a short message says what to try.
+- Tap **--** (no GPS yet) to open the GPS check.
+
+**Fixed**
+- The Navigate button no longer covers Google's name on the small map.
+- Song names show for players that only fill in the "display" fields.
+- More CarPlay and Bluetooth music apps are found by name (ApplePlay and others). If you update, buttons you never changed keep opening the app they opened before.
+
+**To update:** install the new APK over the old one. Your trips, fuel log, buttons and settings stay, and the setup doesn't run by itself.
 
 ## 0.9.6 beta: two new home screens, a music wave and your last tank
 *31 December 2026*

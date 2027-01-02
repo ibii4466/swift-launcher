@@ -79,15 +79,16 @@ GPS dropped out for a moment. Try somewhere with open sky.
 <summary><b>The CarPlay button opens Settings, or does nothing</b></summary>
 <br>
 
-Install the latest version, because this was fixed in 0.9.2. If it still happens, hold the button and pick your CarPlay app again. Swift Launcher doesn't include CarPlay itself.
+Open **Settings › Check my setup** and tap **Six buttons**. Or hold the button and pick your CarPlay app again. Swift Launcher doesn't include CarPlay itself.
 </details>
 
 <details>
 <summary><b>The music buttons do nothing</b></summary>
 <br>
 
-- Allow **Song names** on the checklist, if your head unit offers it.
-- While CarPlay is connected, use the music buttons in CarPlay. Many head units turn Bluetooth music off then.
+- Run the music test: **Settings › Check my setup › Music buttons**. It tries three ways and keeps the one that works.
+- Allow **Song names**, if your head unit offers it.
+- Some head units keep the controls inside CarPlay or Android Auto. The setting to change that doesn't exist, so use the CarPlay or Android Auto button for your songs. The music buttons still work with Bluetooth music.
 </details>
 
 <details>
@@ -130,7 +131,7 @@ It hides when it has nothing recent to show, and comes back by itself. It needs 
 <summary><b>"Map needs internet" or "Map needs GPS"</b></summary>
 <br>
 
-The map needs both. **Navigate** still opens Google Maps.
+The map needs both. Until then, City and Highway show a big clock instead. The map comes back by itself, and **Navigate** still opens Google Maps.
 </details>
 
 <details>
@@ -146,14 +147,16 @@ Turn them on in Settings › Clock and cards. They show on **Glance**, **Highway
 <summary><b>Trips are missing</b></summary>
 <br>
 
-Check that **Record drives** is on, and allow **Runs in background**.
+Check that **Record drives** is on. Allow **Runs in background**, and give **Location** the choice **Allow all the time**. A trip starts at 10 km/h, or after about 150 metres.
+
+In version 0.9.6 and older, a head unit with a wrong clock could delete old trips. 0.9.7 never deletes trips.
 </details>
 
 <details>
 <summary><b>A trip has the wrong time</b></summary>
 <br>
 
-The head unit's clock can be wrong after a full power cut, until it corrects itself.
+The head unit's clock can be wrong after a full power cut, until it corrects itself. From 0.9.7, a trip in progress is corrected along with the clock.
 </details>
 
 <details>

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Version 0.9.6 beta</b> &nbsp;·&nbsp; Android 8.0 or newer &nbsp;·&nbsp; 0.3 MB &nbsp;·&nbsp; Free, no ads, no account
+  <b>Version 0.9.7 beta</b> &nbsp;·&nbsp; Android 8.0 or newer &nbsp;·&nbsp; 0.3 MB &nbsp;·&nbsp; Free, no ads, no account
 </p>
 
 <p align="center">
@@ -23,22 +23,22 @@
 
 I wanted a home screen for my own Suzuki Swift that shows what I need while driving, in big, clear cards. So I built one with the help of Claude. It now runs on other head units too.
 
-**New in 0.9.6:** two home screens, **Highway** and **City**, a moving music wave, a full music page, your last tank's mileage on the home screen, and a gold colour. [Everything that changed](RELEASE-NOTES.md)
+**New in 0.9.7:** the app **sets itself up** the first time, a choice between **CarPlay and Android Auto**, a big clock in City and Highway when there's no internet, and trips that are safer and ignore GPS jumps while parked. [Everything that changed](RELEASE-NOTES.md)
 
 ## Five home screens
 
 <table>
   <tr>
     <td width="50%"><img src="images/glance-classic.png" alt="Glance home screen"><br><b>Glance</b><br>Everyday driving. Everything at a quick look.</td>
-    <td width="50%"><img src="images/highway.png" alt="Highway home screen"><br><b>Highway</b> (new)<br>Long drives. The biggest speed, and your music.</td>
+    <td width="50%"><img src="images/highway.png" alt="Highway home screen"><br><b>Highway</b><br>Long drives. The biggest speed, and your music.</td>
   </tr>
   <tr>
-    <td><img src="images/city-day.png" alt="City home screen by day"><br><b>City</b> (new)<br>Traffic and errands. A bigger map, every app one tap away.</td>
+    <td><img src="images/city-day.png" alt="City home screen by day"><br><b>City</b><br>Traffic and errands. A bigger map, every app one tap away.</td>
     <td><img src="images/sport.png" alt="Sport home screen"><br><b>Sport</b><br>A round speedometer and the 0–100 timer.</td>
   </tr>
   <tr>
     <td><img src="images/glass.png" alt="Glass home screen"><br><b>Glass</b><br>Calm, over a living sky or your own photo.</td>
-    <td><img src="images/music-page.png" alt="Music page"><br><b>Music page</b> (new)<br>Tap the song. Big buttons, and a wave that moves while it plays.</td>
+    <td><img src="images/music-page.png" alt="Music page"><br><b>Music page</b><br>Tap the song. Big buttons, and a wave that moves while it plays.</td>
   </tr>
 </table>
 
@@ -47,6 +47,10 @@ I wanted a home screen for my own Suzuki Swift that shows what I need while driv
 ## What it does
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/setup-buttons.png" alt="First-time setup"><br><b>Sets itself up</b> (new)<br>Finds your apps, asks for permissions one at a time and tests the music buttons.</td>
+    <td width="50%"><img src="images/setup-look.png" alt="Pick a home screen and a colour"><br><b>Pick your look</b> (new)<br>Five home screens and five colours.</td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/test-runs.png" alt="Test runs screen"><br><b>0–100 timer</b><br>Also 60–100, 100–0 braking and 400 m. No start button.</td>
     <td width="50%"><img src="images/fuel-sample.png" alt="Fuel mileage with sample numbers"><br><b>Fuel mileage</b><br>Km per litre and cost, from your fill-ups. <i>Sample numbers.</i></td>
@@ -62,7 +66,7 @@ I wanted a home screen for my own Suzuki Swift that shows what I need while driv
 1. **Download** [SwiftLauncher.apk](https://github.com/ibii4466/swift-launcher/raw/main/SwiftLauncher.apk) in the head unit's browser, or copy it over on a USB stick.
 2. **Open it.** If Android stops you, tap **Settings**, turn on **Allow from this source**, go back and tap **Install**.
 3. **Press Home**, choose **Swift Launcher**, then **Always**. You can [switch back](INSTALL.md#go-back-or-remove-it) at any time.
-4. **Open Settings** and tap the label at the top right. Allow each line that isn't green, starting with **Location**.
+4. **Follow the setup** that opens by itself. It finds your apps and asks for each permission, starting with **Location**.
 
 Set it up while parked. **Updating?** Install the new version over the old one, and your trips stay. Don't uninstall first.
 
@@ -71,6 +75,7 @@ Set it up while parked. **Updating?** Install the new version over the old one, 
 | Head unit | Car | Result |
 |---|---|---|
 | **HCT / Microntek**, Android 13, 1024×600 | Suzuki Swift GLX | ✅ Works. This is the one I built it on. 0.9.6 runs here |
+| **Rockchip "auto_rk_t10"** (sold as Victor), Android 11, 1280×720 | Another car | ✅ 0.9.6 installs, with all permissions<br>⚠️ With wireless CarPlay connected, CarPlay keeps the music buttons and song names |
 | **FlyAudio T13**, Android 8.1, 1280×720 | Toyota Yaris | ✅ Tested up to 0.9.5: home screen, CarPlay button, voice and Bluetooth music work<br>⚠️ Speed and trips are untested, because that car's GPS found no satellites |
 | **Anything else** on Android 8.0 or newer | | ❔ It should run, but nobody has confirmed it yet |
 
@@ -84,7 +89,7 @@ Tried it on another one? [Tell me how it went](https://github.com/ibii4466/swift
 <summary><b>Does it add CarPlay?</b></summary>
 <br>
 
-No. The CarPlay button opens the CarPlay app your head unit already has, such as DiPlay, ZLink or Phone Connect.
+No. The first button opens the CarPlay or Android Auto app your head unit already has, such as DiPlay, ZLink or Phone Connect.
 </details>
 
 <details>

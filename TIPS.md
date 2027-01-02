@@ -16,6 +16,7 @@ Small things that make it better. Set them up while parked.
 ## Faster every day
 - **Tap the song** for big music buttons.
 - **Tap your speed** to open Trips. Tap **Today** for today's drives, and **Service** to edit the next service.
+- **Something stopped working?** Settings › Check my setup.
 - **Hold any app button** to swap it. Good ones to add: **Add fuel** and **Trips and reports**.
 - **Hold an app in All apps** to put it on a button or hide it. Hiding the apps you never use makes the list much shorter.
 - **Tap a letter** in All apps instead of scrolling.

@@ -1,6 +1,6 @@
 # Guide
 
-For version 0.9.6 beta. New here? Start with **[Install, step by step](INSTALL.md)**, then come back to see what everything does.
+For version 0.9.7 beta. New here? Start with **[Install, step by step](INSTALL.md)**, then come back to see what everything does.
 
 *Pictures use sample numbers and maps.*
 
@@ -25,7 +25,28 @@ Done it before? Download [SwiftLauncher.apk](https://github.com/ibii4466/swift-l
 
 ## 2. First setup
 
-Do this once, parked, with the engine on and a view of the sky.
+The app sets itself up the first time it opens. It takes about two minutes, parked. Every step can be skipped, and **Finish later** stops it at any time.
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/setup-scan.png" alt="Setup step 1: it looks at the head unit"><br><b>1. It looks around</b><br>Android asks for your location first: tap <b>Allow</b>. Then it finds your screen, CarPlay, phone and music apps by itself.</td>
+    <td width="50%"><img src="images/setup-buttons.png" alt="Setup step 2: six buttons filled in"><br><b>2. Your six buttons</b><br>Already filled in. Choose <b>iPhone</b> or <b>Android</b>, and tap a button to change it.</td>
+  </tr>
+  <tr>
+    <td><img src="images/setup-permissions.png" alt="Setup step 3: permissions, one at a time"><br><b>3. Permissions</b><br>One at a time, with the reason. Android opens its own page: switch on <b>Swift Launcher</b>, then press <b>Back</b>.</td>
+    <td><img src="images/setup-music.png" alt="Setup step 4: the music test"><br><b>4. Music test</b><br>If you use CarPlay or Android Auto, wait until it's connected. Then play a song. It's paused once, and you say whether it stopped.</td>
+  </tr>
+  <tr>
+    <td><img src="images/setup-look.png" alt="Setup step 5: pick a home screen and a colour"><br><b>5. Your home screen</b><br>Pick one of five, and a colour. You can change both later.</td>
+    <td>If you start driving, the setup closes. It's offered once more the next time the app starts. After that you'll find it in <b>Settings › Check my setup</b>.</td>
+  </tr>
+</table>
+
+**Updating from an older version?** The setup doesn't open by itself, and your buttons and settings stay. Open it from **Settings › Check my setup** if you like.
+
+**Check my setup** shows your buttons, permissions, music, GPS, voice and internet on one page, each with a fix. Use it when something stops working.
+
+### The full checklist
 
 1. Open **Settings** from the home screen.
 2. Tap the label at the top right. It says **All good on this head unit** or how many things there are to check.
@@ -86,7 +107,7 @@ The speed takes up the left side, with heading, trip, time and last tank next to
 ### City
 ![City](images/city.png)
 
-A bigger map in the middle, with weather and prayer time above it. All eight buttons are at the side: your six apps, **Navigate** and **All apps**.
+A bigger map in the middle, with weather and prayer time above it. All eight buttons are at the side: your six apps, **Navigate** and **All apps**. Without internet, a big clock takes the map's place and **Navigate** stays. Highway does the same.
 
 <img src="images/city-day.png" alt="City by day" width="70%">
 
@@ -112,6 +133,7 @@ Every home screen shows the km per litre of your last full tank.
 ### Music
 ![Music page](images/music-page.png)
 
+- **The three buttons** work with the music your head unit lets other apps control. Some head units keep the controls inside CarPlay or Android Auto. Then use that button for your songs, and the music buttons for Bluetooth music.
 - **Tap the song** for the music page: a big title, big buttons and your speed. **Open music app** goes to the player itself.
 - **The wave** moves while a song plays and stops when you pause. It doesn't listen to your music. Turn it off in **Settings › Home screen › Music wave**.
 - **Long song names** scroll by.
@@ -195,9 +217,10 @@ Open it from **Drive mode › Test runs**, or the button on the Sport home scree
 Drives are recorded by themselves, even while you use another app.
 
 **When does a trip start and end?**
-- It starts when the car first **moves**, not when you turn the key. You'll see a green **● TRIP ON**.
+- It starts when you reach **10 km/h**, or after about **150 metres** of real driving at any speed, such as in a jam. Those first metres count. You'll see a green **● TRIP ON**.
+- GPS that jumps around while you're parked doesn't start a trip.
 - It ends after the car has stood still for **5 minutes**. The end time is when you stopped.
-- Move again within **10 minutes** of stopping and it carries on as the same trip, so a traffic jam doesn't split your drive.
+- Move again within **10 minutes** of stopping and it carries on as the same trip, so a traffic jam doesn't split your drive. A queue that moves less than about 60 metres in 5 minutes counts as standing still.
 
 **The report** has tabs, and ‹ › goes back in time:
 
@@ -212,7 +235,9 @@ Drives are recorded by themselves, even while you use another app.
 
 **Driving score:** off by default. Turn on **Settings › Trips and fuel › Show driving score** to see harsh braking, fast starts, speeding and idling, with a tip.
 
-**How long it's kept:** routes for 6 months, totals for 5 years.
+**In a tunnel or without GPS** the trip goes on for up to 30 minutes, and the straight line through the gap is added to the distance.
+
+**How long it's kept:** your trips for good, and the routes of the last 3,000. Drives under 200 metres aren't saved.
 
 **Stop recording:** turn off **Settings › Trips and fuel › Record drives**. If someone else drives your car, tell them it records.
 
@@ -238,7 +263,7 @@ Drives are recorded by themselves, even while you use another app.
 
 | Page | What you can change |
 |---|---|
-| **Home screen** | Layout, music wave, Glass background, your photo, colours, which side the apps are on (Highway and City), top text, and the way back to the stock home screen |
+| **Home screen** | Layout, music wave, Glass background, your photo, colours, iPhone or Android, which side the apps are on (Highway and City), top text, and the way back to the stock home screen |
 | **Clock and cards** | 12 or 24-hour clock. Prayer times card (off by default; Karachi method, Hanafi Asr, worked out from GPS) |
 | **Theme** | **Auto** (follows headlights, or sunset), **Day** or **Night** |
 | **Welcome voice** | Welcome and goodbye on or off, your own words, the voice, and opening Swift Launcher when the car starts |
@@ -299,6 +324,7 @@ Tap **GPS** at the top of the home screen, or **Test GPS** in Head unit info. Pa
 | Head unit | Tested in | What works |
 |---|---|---|
 | **HCT / Microntek**, Android 13 | Suzuki Swift GLX, up to 0.9.6 | Home screens, speed, trips, test runs, weather, voice, music buttons and night look |
+| **Rockchip "auto_rk_t10"** (sold as Victor), Android 11, 1280×720 | 0.9.6 | Home screens, settings and all permissions. While wireless CarPlay is connected, the music buttons and song names don't work, because CarPlay keeps them |
 | **FlyAudio T13**, really Android 8.1 | Toyota Yaris, up to 0.9.5 | Home screen, All apps, settings, CarPlay button, welcome voice and Bluetooth music buttons. No song names. Speed and trips are untested, because that car's GPS found no satellites |
 
 <details>
